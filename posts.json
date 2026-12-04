@@ -1,0 +1,114 @@
+{
+ "12": {
+  "id": 12,
+  "date": "2026-11-30T08:14:33+00:00",
+  "html": "Привіт! Це Нейрон UA 🧠<br><br>Штучний інтелект змінюється так швидко, що за новинами не встигаєш. Тут я збираю головне: коротко, українською і без води.<br><br>Що буде в каналі:<br><br>📰 Новини: що сталося у світі ШІ і чому це важливо<br>🧩 Нові сервіси: що з’явилося і кому згодиться<br>✍️ Промпти: готові, можна копіювати й користуватись<br>🎁 Безкоштовно і зі знижками: щоб не переплачувати<br>💭 Моя думка: де реальна користь, а де хайп<br><br>Пишу кілька разів на день. Без спаму і без «ШОК! ШІ ЗАМІНИТЬ ВСІХ».<br><br>Підписуйся, щоб не пропустити, і кинь друзям, які досі думають, що ШІ — це тільки ChatGPT 😉",
+  "slug": "12-pryvit-tse-neiron-ua",
+  "title": "Привіт! Це Нейрон UA",
+  "description": "Штучний інтелект змінюється так швидко, що за новинами не встигаєш. Тут я збираю головне: коротко, українською і без води. Що буде в каналі Новини: що…"
+ },
+ "17": {
+  "id": 17,
+  "date": "2026-11-30T13:38:38+00:00",
+  "html": "⚖️ OpenAI відповіла Apple зустрічним позовом<br><br>Цього літа Apple подала на OpenAI до суду: звинуватила в крадіжці комерційних таємниць. Тепер OpenAI відповідає тим самим і не тільки. За даними Bloomberg, компанія стверджує, що, коли вона почала готуватися до виходу на ринок заліза, Apple стала тиснути на постачальників, щоб ті не співпрацювали з OpenAI, а ще жорсткими трудовими обмеженнями ускладнювала їй доступ до сильних інженерів. Крім того, OpenAI теж звинувачує Apple в крадіжці таємниць.<br><br>Apple в коментарі Financial Times назвала це спробою відвернути увагу від суті справи й нагадала, що OpenAI уже зобов'язали припинити використання конфіденційної інформації Apple. Раніше Apple заявляла, що керівники OpenAI, зокрема Тан Тан, просили кандидатів приносити на співбесіди деталі техніки Apple. OpenAI відповідає, що чужі таємниці їй не потрібні.<br><br>Для звичайних користувачів це поки що юридична війна, а не зміни в продуктах. Але показово: у 2024 році ці компанії об'єднали ChatGPT із Siri, а тепер судяться. Схоже, на ринку пристроїв із ШІ стає тісно 🍎<br><br>🔗 TechCrunch: <a href=\"https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/\" rel=\"nofollow noopener\" target=\"_blank\">https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/</a>",
+  "slug": "17-openai-vidpovila-apple-zustrichnym-pozovom",
+  "title": "OpenAI відповіла Apple зустрічним позовом",
+  "description": "Цього літа Apple подала на OpenAI до суду: звинуватила в крадіжці комерційних таємниць. Тепер OpenAI відповідає тим самим і не тільки. За даними Bloomberg,…"
+ },
+ "18": {
+  "id": 18,
+  "date": "2026-11-30T14:08:58+00:00",
+  "html": "📄 Amazon запускає свої Docs, Sheets і Slides з ШІ всередині<br><br>AWS додала до робочого простору Quick три застосунки: Quick Docs, Sheets і Slides. ШІ-агент працює в файлі як колега: має власний курсор, лишає коментарі, вносить правки з історією змін і може підтягнути контекст із листів чи проєктів співробітника.<br><br>Quick Docs з'явиться в прев'ю в грудні, Sheets і Slides у січні 2027-го. Ціна від $20 на користувача на місяць. Раніше Amazon уже пробувала вийти на цей ринок із WorkDocs, але закрила його.<br><br>Для тих, хто шукає альтернативу Microsoft і Google в офісних задачах.<br><br>🔗 TechCrunch: <a href=\"https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/\" rel=\"nofollow noopener\" target=\"_blank\">https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/</a>",
+  "slug": "18-amazon-zapuskaie-svoi-docs-sheets-i-slides-z-shi-vseredyni",
+  "title": "Amazon запускає свої Docs, Sheets і Slides з ШІ всередині",
+  "description": "AWS додала до робочого простору Quick три застосунки: Quick Docs, Sheets і Slides. ШІ-агент працює в файлі як колега: має власний курсор, лишає коментарі,…"
+ },
+ "19": {
+  "id": 19,
+  "date": "2026-12-01T06:33:58+00:00",
+  "html": "🔐 Anthropic: ШІ не зламав сучасне шифрування<br><br>Через загадковий допис інженера компанії про групу криптографів мережею поширилися чутки, що ШІ знайшов діру в RSA-2048, одному з ключових алгоритмів кібербезпеки.<br><br>Anthropic це спростувала. Опубліковані теоретичні роботи стосуються постквантової криптографії й не мають практичних наслідків для сучасного захисту.<br><br>🔗 The Verge: <a href=\"https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world\" rel=\"nofollow noopener\" target=\"_blank\">https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world</a>",
+  "slug": "19-anthropic-shi-ne-zlamav-suchasne-shyfruvannia",
+  "title": "Anthropic: ШІ не зламав сучасне шифрування",
+  "description": "Через загадковий допис інженера компанії про групу криптографів мережею поширилися чутки, що ШІ знайшов діру в RSA-2048, одному з ключових алгоритмів…"
+ },
+ "20": {
+  "id": 20,
+  "date": "2026-12-01T08:51:21+00:00",
+  "html": "✍️ Промпт: Мозковий штурм без застою<br><br>Допомагає вийти за межі перших очевидних ідей, коли треба щось придумати.<br><br><pre>Ти — партнер для мозкового штурму. Допоможи мені знайти ідеї для моєї задачі.<br><br>1. Якщо даних бракує, постав до трьох уточнювальних запитань і дочекайся відповіді.<br>2. Запропонуй 10 ідей: 5 звичайних і 5 несподіваних.<br>3. До кожної додай одне речення з суттю.<br>4. Познач три найсильніші й коротко поясни чому.<br>5. Запитай, який напрямок розвинути далі.<br><br>Пиши просто, без води.<br><br>Моя задача нижче:</pre>",
+  "slug": "20-prompt-mozkovyi-shturm-bez-zastoiu",
+  "title": "Промпт: Мозковий штурм без застою",
+  "description": "Допомагає вийти за межі перших очевидних ідей, коли треба щось придумати. Ти — партнер для мозкового штурму. Допоможи мені знайти ідеї для моєї задачі. 1.…"
+ },
+ "21": {
+  "id": 21,
+  "date": "2026-12-01T19:46:38+00:00",
+  "html": "💸 OpenAI не може закрити раунд на $20 млрд<br><br>За даними Financial Times, інвестори вагаються. Спершу компанія хотіла $30 млрд за оцінки від $1,4 трлн, а тепер просить до $20 млрд за $1,25 трлн і подовжила термін збору.<br><br>Додає сумнівів і збитковість: минулого кварталу збиток становив близько $13,5 млрд (з урахуванням виплат акціями), а в Anthropic лише $567 млн. Сама OpenAI тим часом хвалиться 1,2 млрд користувачів щотижня.<br><br>🔗 The Decoder: <a href=\"https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/\" rel=\"nofollow noopener\" target=\"_blank\">https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/</a>",
+  "slug": "21-openai-ne-mozhe-zakryty-raund-na-20-mlrd",
+  "title": "OpenAI не може закрити раунд на $20 млрд",
+  "description": "За даними Financial Times, інвестори вагаються. Спершу компанія хотіла $30 млрд за оцінки від $1,4 трлн, а тепер просить до $20 млрд за $1,25 трлн і…"
+ },
+ "22": {
+  "id": 22,
+  "date": "2026-12-02T09:13:50+00:00",
+  "html": "🔐 Стаття Anthropic про злам шифрування виявилась не апокаліпсисом<br><br>На вихідних безпекова спільнота панікувала через статтю, написану за участі моделей Anthropic: нібито вона показує, як зламати сучасну криптографію. Але в самій роботі описано суто теоретичну атаку на MLWE, на якому тримаються стандарти постквантового шифрування ML-KEM і ML-DSA. Для найслабшого ML-KEM-512 алгоритму потрібні задачі з розмірністю понад 10^3131, а в атомів у видимому Всесвіті їх лише близько 10^80.<br><br>Проте робота не марна: вона натякає, що MLWE може бути не таким стійким, як вважали, бо квантовий комп'ютер теоретично розв'яже його за квазіполіноміальний час.<br><br>🔗 Ars Technica: <a href=\"https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/\" rel=\"nofollow noopener\" target=\"_blank\">https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/</a>",
+  "slug": "22-stattia-anthropic-pro-zlam-shyfruvannia-vyiavylas-ne-apokali",
+  "title": "Стаття Anthropic про злам шифрування виявилась не апокаліпсисом",
+  "description": "На вихідних безпекова спільнота панікувала через статтю, написану за участі моделей Anthropic: нібито вона показує, як зламати сучасну криптографію. Але в…"
+ },
+ "23": {
+  "id": 23,
+  "date": "2026-12-02T10:31:44+00:00",
+  "html": "🔎 Google хоче перетворити Search на «персонального агента знань»<br><br>За даними Business Insider, у внутрішній дорожній карті на 2027 рік і далі голова Search Ліз Рід пише про намір змінити уявлення про пошук: він має допомагати і з особистими питаннями, а не лише шукати сторінки. Для цього Google хоче враховувати ваші інтереси, улюблені сайти, підписки та сторонні застосунки.<br><br>Крім відповідей, пошук мають навчити діяти за користувача. Це поки плани з витоку, а не офіційний анонс.<br><br>🔗 The Verge: <a href=\"https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report\" rel=\"nofollow noopener\" target=\"_blank\">https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report</a>",
+  "slug": "23-google-khoche-peretvoryty-search-na-personalnoho-ahenta-znan",
+  "title": "Google хоче перетворити Search на «персонального агента знань»",
+  "description": "За даними Business Insider, у внутрішній дорожній карті на 2027 рік і далі голова Search Ліз Рід пише про намір змінити уявлення про пошук: він має…"
+ },
+ "24": {
+  "id": 24,
+  "date": "2026-12-02T15:31:47+00:00",
+  "html": "✍️ Промпт: відповідь на діловий лист<br><br>Допомагає швидко скласти ввічливу й змістовну відповідь без годин роздумів.<br><br><pre>Ти помічник з ділового листування. Напиши відповідь на лист, який я вставлю нижче.<br><br>Дотримуйся правил:<br><br>1. Визнач, що саме від мене просять.<br>2. Пиши ввічливо, без канцеляризмів і зайвих реверансів.<br>3. Відповідай на кожне запитання з листа.<br>4. Не вигадуй фактів: якщо даних бракує, постав уточнювальне запитання.<br>5. Вклади відповідь у 120 слів.<br><br>Дай тему листа і сам текст українською.<br><br>Лист нижче:</pre>",
+  "slug": "24-prompt-vidpovid-na-dilovyi-lyst",
+  "title": "Промпт: відповідь на діловий лист",
+  "description": "Допомагає швидко скласти ввічливу й змістовну відповідь без годин роздумів. Ти помічник з ділового листування. Напиши відповідь на лист, який я вставлю…"
+ },
+ "25": {
+  "id": 25,
+  "date": "2026-12-03T06:39:44+00:00",
+  "html": "🧮 Хто отримає $1 млн за гіпотезу Рімана, якщо доказ писав ШІ?<br><br>Математик Anthropic Левент Альпьоге каже, що розв'язав задачу разом із Claude: ідеї його, а з деталями ШІ впорався значно краще. Інститут Клея не певен, що це підпадає під премію, бо правила писали до ери ШІ.<br><br>Вони вимагають публікації, двох років очікування й визнання спільнотою. Тож поки невідомо, кому дістануться гроші: людині, Anthropic, обом чи нікому.<br><br>🔗 The Decoder: <a href=\"https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/\" rel=\"nofollow noopener\" target=\"_blank\">https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/</a>",
+  "slug": "25-khto-otrymaie-1-mln-za-hipotezu-rimana-iakshcho-dokaz-pysav",
+  "title": "Хто отримає $1 млн за гіпотезу Рімана, якщо доказ писав ШІ?",
+  "description": "Математик Anthropic Левент Альпьоге каже, що розв'язав задачу разом із Claude: ідеї його, а з деталями ШІ впорався значно краще. Інститут Клея не певен, що…"
+ },
+ "26": {
+  "id": 26,
+  "date": "2026-12-03T10:50:27+00:00",
+  "html": "🎙 Gemini 4 Live: голосовий ШІ від Google, який може заговорити першим<br><br>Нова голосова модель, за словами Google, відповідає втричі швидше за попередню. З'явилась і опція «proactive video»: ШІ стежить за камерою чи екраном і сам повідомляє, коли щось змінилось.<br><br>Згодиться розробникам, які роблять асистентів, що підказують вчасно, не чекаючи запитання. Доступно в AI Studio та Gemini Live API.<br><br>🔗 The Verge: <a href=\"https://www.theverge.com/tech/1048977/google-gemini-4-live-launch\" rel=\"nofollow noopener\" target=\"_blank\">https://www.theverge.com/tech/1048977/google-gemini-4-live-launch</a>",
+  "slug": "26-gemini-4-live-holosovyi-shi-vid-google-iakyi-mozhe-zahovoryt",
+  "title": "Gemini 4 Live: голосовий ШІ від Google, який може заговорити першим",
+  "description": "Нова голосова модель, за словами Google, відповідає втричі швидше за попередню. З'явилась і опція «proactive video»: ШІ стежить за камерою чи екраном і сам…"
+ },
+ "27": {
+  "id": 27,
+  "date": "2026-12-03T15:33:53+00:00",
+  "html": "🔐 Біткоїн упав до дворічного мінімуму через попередження про ШІ та криптографію<br><br>Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare і Oracle підтримали заклик уряду США переходити на постквантову криптографію. Перед цим АНБ повідомило, що ШІ-компанії розкрили нові відкриття, які впливають на безпеку частини поточних систем шифрування. Деталей поки немає.<br><br>Курс біткоїна у четвер впав приблизно до $52 000, найнижчого рівня від вересня 2024 року. Глава Cloudflare закликав не недооцінювати ризик: під загрозою можуть бути системи на RSA та еліптичних кривих.<br><br>🔗 The Verge: <a href=\"https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security\" rel=\"nofollow noopener\" target=\"_blank\">https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security</a>",
+  "slug": "27-bitkoin-upav-do-dvorichnoho-minimumu-cherez-poperedzhennia-p",
+  "title": "Біткоїн упав до дворічного мінімуму через попередження про ШІ та криптографію",
+  "description": "Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare і Oracle підтримали заклик уряду США переходити на постквантову криптографію. Перед цим АНБ…"
+ },
+ "28": {
+  "id": 28,
+  "date": "2026-12-04T10:14:51+00:00",
+  "html": "🔒 DeepSeek може закрити свої найпотужніші моделі<br><br>Китайський стартап, який прославився відкритими моделями, опублікував політику безпеки з трьома рівнями захисту. Чим ближче технологія до передового краю, тим суворіші обмеження, а для найсильніших моделей з'явилася можливість не публікувати їхні ваги у відкритому доступі.<br><br>Це перша така формальна система управління ризиками серед китайських розробників ШІ. Тепер DeepSeek ближче до підходів, які вже мають провідні американські конкуренти.<br><br>🔗 South China Morning Post: <a href=\"https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety\" rel=\"nofollow noopener\" target=\"_blank\">https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety</a>",
+  "slug": "28-deepseek-mozhe-zakryty-svoi-naipotuzhnishi-modeli",
+  "title": "DeepSeek може закрити свої найпотужніші моделі",
+  "description": "Китайський стартап, який прославився відкритими моделями, опублікував політику безпеки з трьома рівнями захисту. Чим ближче технологія до передового краю,…"
+ },
+ "30": {
+  "id": 30,
+  "date": "2026-12-04T10:31:43+00:00",
+  "html": "🧠 Alibaba випустила Qwen4-35B-A3B<br><br>Мультимодальна MoE-модель: працює з текстом, зображеннями й відео, а контекст сягає 1 млн токенів. З ~35 млрд параметрів на кожен токен задіяно лише близько 3,8 млрд. Ліцензія Apache-2.0, підтримка в transformers, llama.cpp, vLLM і MLX є з першого дня.<br><br>Корисно тим, хто хоче запускати модель у себе або донавчати під власні задачі.<br><br>🔗 Hugging Face: <a href=\"https://huggingface.co/blog/qwen4\" rel=\"nofollow noopener\" target=\"_blank\">https://huggingface.co/blog/qwen4</a>",
+  "slug": "30-alibaba-vypustyla-qwen4-35b-a3b",
+  "title": "Alibaba випустила Qwen4-35B-A3B",
+  "description": "Мультимодальна MoE-модель: працює з текстом, зображеннями й відео, а контекст сягає 1 млн токенів. З ~35 млрд параметрів на кожен токен задіяно лише близько…"
+ }
+}
