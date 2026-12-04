@@ -1,4 +1,4 @@
-"""Локальный просмотр: python serve.py → http://localhost:8777/neuron-ua-site/"""
+"""Локальный просмотр: python serve.py → http://localhost:8777/"""
 import http.server
 import json
 import os
