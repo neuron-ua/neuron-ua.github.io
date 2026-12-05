@@ -126,5 +126,21 @@
   "slug": "33-prompt-idei-dlia-postiv",
   "title": "Промпт: Ідеї для постів",
   "description": "Щоб не сидіти над порожнім екраном, коли час щось публікувати. Ти досвідчений контент-менеджер. Придумай 10 ідей для постів у соцмережах для мого акаунта.…"
+ },
+ "34": {
+  "id": 34,
+  "date": "2026-12-05T06:32:15+00:00",
+  "html": "🚨 Крипторинок оголосив «код червоний»<br><br>Цифрові активи втратили $200 млрд на тлі попередження NSA та побоювань, що ШІ загрожує шифруванню. Біржі запевняють: безпосередньої небезпеки немає, але до складніших атак радять готуватися вже зараз.<br><br>Глава Coinbase Браян Армстронг оголосив Code Red: головний пріоритет компанії тепер постквантовий захист.<br><br>🔗 South China Morning Post: <a href=\"https://www.scmp.com/business/cryptocurrency/article/3376870/extreme-panic-over-code-red-crypto-sector-assets-lose-us200b-nsa-warning\" rel=\"nofollow noopener\" target=\"_blank\">https://www.scmp.com/business/cryptocurrency/article/3376870/extreme-panic-over-code-red-crypto-sector-assets-lose-us200b-nsa-warning</a>",
+  "title": "Крипторинок оголосив «код червоний»",
+  "description": "Цифрові активи втратили $200 млрд на тлі попередження NSA та побоювань, що ШІ загрожує шифруванню. Біржі запевняють: безпосередньої небезпеки немає, але до…",
+  "slug": "34-kryptorynok-oholosyv-kod-chervonyi"
+ },
+ "35": {
+  "id": 35,
+  "date": "2026-12-05T10:31:55+00:00",
+  "html": "🧩 GPT-6 Astra самостійно зламала тестову мережу<br><br>Британський AI Security Institute п'ять місяців будував найскладнішу симульовану мережу, без заздалегідь закладеного шляху атаки. GPT-6 Astra і GPT-6.2 Astra від OpenAI зламали її без людини з першої спроби, а GPT-6.2 Astra впоралася в усіх 12 запусках. GPT-5.6 Sol не змогла жодного разу.<br><br>Для тих, хто стежить за кібербезпекою. Застереження: захисників не було, а запобіжники моделей вимкнули.<br><br>🔗 The Decoder: <a href=\"https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/\" rel=\"nofollow noopener\" target=\"_blank\">https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/</a>",
+  "title": "GPT-6 Astra самостійно зламала тестову мережу",
+  "description": "Британський AI Security Institute п'ять місяців будував найскладнішу симульовану мережу, без заздалегідь закладеного шляху атаки. GPT-6 Astra і GPT-6.2…",
+  "slug": "35-gpt-6-astra-samostiino-zlamala-testovu-merezhu"
  }
 }
