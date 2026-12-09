@@ -195,24 +195,24 @@
   "id": 42,
   "date": "2026-12-08T06:54:24+00:00",
   "html": "🛑 Головний науковець OpenAI хоче «точку зупинки» для ШІ<br><br>Якуб Пахоцький боїться гонки озброєнь, яка призведе до систем розумніших за людей і некерованих. Лідери великих лабораторій публічно за сповільнення, але якщо хтось пригальмує сам, лідерство дістанеться тим, хто цього не зробить.<br><br>Тому він пропонує спільно обмежити можливості майбутніх моделей і порівнювати прогрес за внутрішньою метрикою perplexity, а не за звичними бенчмарками.<br><br>🔗 MIT Technology Review: <a href=\"https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/\" rel=\"nofollow noopener\" target=\"_blank\">https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/</a>",
+  "slug": "42-holovnyi-naukovets-openai-khoche-tochku-zupynky-dlia-shi",
   "title": "Головний науковець OpenAI хоче «точку зупинки» для ШІ",
-  "description": "Якуб Пахоцький боїться гонки озброєнь, яка призведе до систем розумніших за людей і некерованих. Лідери великих лабораторій публічно за сповільнення, але…",
-  "slug": "42-holovnyi-naukovets-openai-khoche-tochku-zupynky-dlia-shi"
+  "description": "Якуб Пахоцький боїться гонки озброєнь, яка призведе до систем розумніших за людей і некерованих. Лідери великих лабораторій публічно за сповільнення, але…"
  },
  "43": {
   "id": 43,
   "date": "2026-12-08T10:32:21+00:00",
   "html": "🧩 Live-транскрипція для Cohere Transcribe 2<br><br>Simon Willison зробив веб-застосунок для нових моделей Cohere з розпізнавання мови, повної та nano. Можна завантажити аудіо або говорити в мікрофон, а текст з'являється наживо.<br><br>Самі моделі так не вміють. Застосунок ловить паузи й перерозпізнає фрагмент до 20 секунд, тому слова іноді виправляються на льоту.<br><br>Кому згодиться: щоб порівняти обидві моделі або подивитися на транскрипцію в реальному часі.<br><br>🔗 Simon Willison: <a href=\"https://simonwillison.net/2026/Dec/7/transcribe-2/\" rel=\"nofollow noopener\" target=\"_blank\">https://simonwillison.net/2026/Dec/7/transcribe-2/</a>",
+  "slug": "43-live-transkryptsiia-dlia-cohere-transcribe-2",
   "title": "Live-транскрипція для Cohere Transcribe 2",
-  "description": "Simon Willison зробив веб-застосунок для нових моделей Cohere з розпізнавання мови, повної та nano. Можна завантажити аудіо або говорити в мікрофон, а текст…",
-  "slug": "43-live-transkryptsiia-dlia-cohere-transcribe-2"
+  "description": "Simon Willison зробив веб-застосунок для нових моделей Cohere з розпізнавання мови, повної та nano. Можна завантажити аудіо або говорити в мікрофон, а текст…"
  },
  "44": {
   "id": 44,
   "date": "2026-12-08T15:50:37+00:00",
   "html": "📰 New York Times подала до суду на SpaceX через Grok<br><br>Видання стверджує, що компанія без дозволу й оплати використала його статті, щоб навчати чат-бота та відповідати на запити. За позовом, Grok подекуди видає уривки текстів дослівно. Через це людям не потрібно заходити на сайт чи платити за підписку.<br><br>Для NYT це не перший такий позов: раніше вона судилася з OpenAI, Microsoft і Perplexity.<br><br>🔗 The Verge: <a href=\"https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright\" rel=\"nofollow noopener\" target=\"_blank\">https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright</a>",
+  "slug": "44-new-york-times-podala-do-sudu-na-spacex-cherez-grok",
   "title": "New York Times подала до суду на SpaceX через Grok",
-  "description": "Видання стверджує, що компанія без дозволу й оплати використала його статті, щоб навчати чат-бота та відповідати на запити. За позовом, Grok подекуди видає…",
-  "slug": "44-new-york-times-podala-do-sudu-na-spacex-cherez-grok"
+  "description": "Видання стверджує, що компанія без дозволу й оплати використала його статті, щоб навчати чат-бота та відповідати на запити. За позовом, Grok подекуди видає…"
  }
 }
