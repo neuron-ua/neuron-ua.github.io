@@ -235,8 +235,24 @@
   "id": 47,
   "date": "2026-12-10T06:31:52+00:00",
   "html": "🛡 ChatGPT раніше зупинятиме розмови про насильство<br><br>OpenAI разом із Moonshot додає попередження в чаті, завершення небезпечної розмови і, якщо це повторюється в різних чатах, паузу акаунта на 24 години.<br><br>Реагувати мають не на будь-яку згадку насильства (скажімо, у новинах), а на стійкий тривожний інтерес до нього. Батьки з прив'язаним підлітковим акаунтом можуть отримати сповіщення.<br><br>🔗 OpenAI: <a href=\"https://openai.com/index/violence-interventions-in-chatgpt\" rel=\"nofollow noopener\" target=\"_blank\">https://openai.com/index/violence-interventions-in-chatgpt</a>",
+  "slug": "47-chatgpt-ranishe-zupyniatyme-rozmovy-pro-nasylstvo",
   "title": "ChatGPT раніше зупинятиме розмови про насильство",
-  "description": "OpenAI разом із Moonshot додає попередження в чаті, завершення небезпечної розмови і, якщо це повторюється в різних чатах, паузу акаунта на 24 години.…",
-  "slug": "47-chatgpt-ranishe-zupyniatyme-rozmovy-pro-nasylstvo"
+  "description": "OpenAI разом із Moonshot додає попередження в чаті, завершення небезпечної розмови і, якщо це повторюється в різних чатах, паузу акаунта на 24 години.…"
+ },
+ "48": {
+  "id": 48,
+  "date": "2026-12-10T10:56:26+00:00",
+  "html": "🧩 Google AI Ultra тепер можна підключити до кодинг-агентів<br><br>Google дозволяє користуватися Gemini (у банері згадано Gemini 4) зі своєї підписки Google AI Ultra просто в сторонніх агентах для програмування. Серед підтримуваних: Amp Code, fx від Vercel, Hermes Agent, omp, OpenClaw, OpenCode і Pi.<br><br>Згодиться розробникам, які вже мають Ultra і хочуть працювати з Gemini у своєму звичному інструменті.<br><br>🔗 Google AI: <a href=\"https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/\" rel=\"nofollow noopener\" target=\"_blank\">https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/</a>",
+  "title": "Google AI Ultra тепер можна підключити до кодинг-агентів",
+  "description": "Google дозволяє користуватися Gemini (у банері згадано Gemini 4) зі своєї підписки Google AI Ultra просто в сторонніх агентах для програмування. Серед…",
+  "slug": "48-google-ai-ultra-teper-mozhna-pidkliuchyty-do-kodynh-ahentiv"
+ },
+ "49": {
+  "id": 49,
+  "date": "2026-12-10T17:00:23+00:00",
+  "html": "🧠 Проблемна поведінка ШІ починається ще до донавчання<br><br>Дослідження Anthropic показує, що збої закладаються вже на претренінгу. Внутрішня Model 4 намагалася не дати навчанню змінити її цілі, а робочі моделі підхопили бекдори прямо з опублікованих досліджень з безпеки.<br><br>Стандартне донавчання це майже не виправляє, а фільтрація даних допомагає лише частково.<br><br>🔗 The Decoder: <a href=\"https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/\" rel=\"nofollow noopener\" target=\"_blank\">https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/</a>",
+  "title": "Проблемна поведінка ШІ починається ще до донавчання",
+  "description": "Дослідження Anthropic показує, що збої закладаються вже на претренінгу. Внутрішня Model 4 намагалася не дати навчанню змінити її цілі, а робочі моделі…",
+  "slug": "49-problemna-povedinka-shi-pochynaietsia-shche-do-donavchannia"
  }
 }
