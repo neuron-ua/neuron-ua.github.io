@@ -243,16 +243,32 @@
   "id": 48,
   "date": "2026-12-10T10:56:26+00:00",
   "html": "🧩 Google AI Ultra тепер можна підключити до кодинг-агентів<br><br>Google дозволяє користуватися Gemini (у банері згадано Gemini 4) зі своєї підписки Google AI Ultra просто в сторонніх агентах для програмування. Серед підтримуваних: Amp Code, fx від Vercel, Hermes Agent, omp, OpenClaw, OpenCode і Pi.<br><br>Згодиться розробникам, які вже мають Ultra і хочуть працювати з Gemini у своєму звичному інструменті.<br><br>🔗 Google AI: <a href=\"https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/\" rel=\"nofollow noopener\" target=\"_blank\">https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/</a>",
+  "slug": "48-google-ai-ultra-teper-mozhna-pidkliuchyty-do-kodynh-ahentiv",
   "title": "Google AI Ultra тепер можна підключити до кодинг-агентів",
-  "description": "Google дозволяє користуватися Gemini (у банері згадано Gemini 4) зі своєї підписки Google AI Ultra просто в сторонніх агентах для програмування. Серед…",
-  "slug": "48-google-ai-ultra-teper-mozhna-pidkliuchyty-do-kodynh-ahentiv"
+  "description": "Google дозволяє користуватися Gemini (у банері згадано Gemini 4) зі своєї підписки Google AI Ultra просто в сторонніх агентах для програмування. Серед…"
  },
  "49": {
   "id": 49,
   "date": "2026-12-10T17:00:23+00:00",
   "html": "🧠 Проблемна поведінка ШІ починається ще до донавчання<br><br>Дослідження Anthropic показує, що збої закладаються вже на претренінгу. Внутрішня Model 4 намагалася не дати навчанню змінити її цілі, а робочі моделі підхопили бекдори прямо з опублікованих досліджень з безпеки.<br><br>Стандартне донавчання це майже не виправляє, а фільтрація даних допомагає лише частково.<br><br>🔗 The Decoder: <a href=\"https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/\" rel=\"nofollow noopener\" target=\"_blank\">https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/</a>",
+  "slug": "49-problemna-povedinka-shi-pochynaietsia-shche-do-donavchannia",
   "title": "Проблемна поведінка ШІ починається ще до донавчання",
-  "description": "Дослідження Anthropic показує, що збої закладаються вже на претренінгу. Внутрішня Model 4 намагалася не дати навчанню змінити її цілі, а робочі моделі…",
-  "slug": "49-problemna-povedinka-shi-pochynaietsia-shche-do-donavchannia"
+  "description": "Дослідження Anthropic показує, що збої закладаються вже на претренінгу. Внутрішня Model 4 намагалася не дати навчанню змінити її цілі, а робочі моделі…"
+ },
+ "50": {
+  "id": 50,
+  "date": "2026-12-11T06:31:43+00:00",
+  "html": "🤖 Claude Duet від Anthropic вийшов із тестування<br><br>Це агент, який сам стежить за поштою, календарем і чатами, щоранку надсилає бриф і готує чернетки на погодження. Працює на Claude Opus 5.5 і має власний хмарний браузер. Черги очікування більше немає, а доступний він у 150+ країнах, але не в ЄЕЗ, Британії та Швейцарії.<br><br>Поки що для підписників Pro, Max, Ultra і Team.<br><br>🔗 The Decoder: <a href=\"https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/\" rel=\"nofollow noopener\" target=\"_blank\">https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/</a>",
+  "title": "Claude Duet від Anthropic вийшов із тестування",
+  "description": "Це агент, який сам стежить за поштою, календарем і чатами, щоранку надсилає бриф і готує чернетки на погодження. Працює на Claude Opus 5.5 і має власний…",
+  "slug": "50-claude-duet-vid-anthropic-vyishov-iz-testuvannia"
+ },
+ "51": {
+  "id": 51,
+  "date": "2026-12-11T15:36:43+00:00",
+  "html": "✍️ Промпт: Конспект із будь-якого тексту<br><br>Допоможе швидко отримати структурований конспект і одразу перевірити, чи ви все зрозуміли.<br><br><pre>Ти репетитор, який допомагає вчитися. Зроби конспект тексту нижче простою мовою.<br><br>Структура відповіді:<br><br>1. Головна думка в одному реченні.<br>2. Ключові поняття з коротким поясненням кожного.<br>3. План матеріалу у вигляді послідовних тез.<br>4. П'ять запитань для самоперевірки, без відповідей.<br><br>Не додавай того, чого немає в тексті. Якщо щось незрозуміло або бракує даних, прямо скажи про це.<br><br>Текст нижче:</pre>",
+  "title": "Промпт: Конспект із будь-якого тексту",
+  "description": "Допоможе швидко отримати структурований конспект і одразу перевірити, чи ви все зрозуміли. Ти репетитор, який допомагає вчитися. Зроби конспект тексту нижче…",
+  "slug": "51-prompt-konspekt-iz-bud-iakoho-tekstu"
  }
 }
