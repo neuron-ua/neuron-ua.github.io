@@ -270,5 +270,21 @@
   "slug": "51-prompt-konspekt-iz-bud-iakoho-tekstu",
   "title": "Промпт: Конспект із будь-якого тексту",
   "description": "Допоможе швидко отримати структурований конспект і одразу перевірити, чи ви все зрозуміли. Ти репетитор, який допомагає вчитися. Зроби конспект тексту нижче…"
+ },
+ "52": {
+  "id": 52,
+  "date": "2026-12-13T08:09:20+00:00",
+  "html": "🎂 OpenAI випустила GPT-6.3 Astra<br><br>Це спроба виправитися після невдалої GPT-6.2. Модель дешевша за завдання, напряму розуміє аудіо й відео та має режим persistent: над однією задачею вона може працювати до 24 годин. У тесті KernelGen від самої OpenAI він підняв результат із 60,8% до 76,5%.<br><br>Ліміти для Plus, Pro і Business збільшили втричі, а ціни в API лишилися як у 6.2.<br><br>🔗 Latent Space: <a href=\"https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/\" rel=\"nofollow noopener\" target=\"_blank\">https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/</a>",
+  "title": "OpenAI випустила GPT-6.3 Astra",
+  "description": "Це спроба виправитися після невдалої GPT-6.2. Модель дешевша за завдання, напряму розуміє аудіо й відео та має режим persistent: над однією задачею вона…",
+  "slug": "52-openai-vypustyla-gpt-6-3-astra"
+ },
+ "53": {
+  "id": 53,
+  "date": "2026-12-13T19:08:45+00:00",
+  "html": "🦊 Mozilla знайшла 146 багів у Firefox за три тижні з GPT-6 Cyber<br><br>Для цього команда зібрала агентну систему: ШІ шукає вразливості в коді, перевіряє здогадки фазингом і готує відтворюваний тест та пропозицію виправлення. Другий агент перевіряє знахідку, 17 багів визнали серйозними.<br><br>Нічого не йде в реліз без людей: інженери оцінюють докази, пишуть фінальні патчі, а ще один інженер їх рев'юїть.<br><br>Корисно командам, які хочуть підключити ШІ до безпеки, не відмовляючись від людського контролю.<br><br>🔗 OpenAI: <a href=\"https://openai.com/business/customer-stories/mozilla-firefox-security\" rel=\"nofollow noopener\" target=\"_blank\">https://openai.com/business/customer-stories/mozilla-firefox-security</a>",
+  "title": "Mozilla знайшла 146 багів у Firefox за три тижні з GPT-6 Cyber",
+  "description": "Для цього команда зібрала агентну систему: ШІ шукає вразливості в коді, перевіряє здогадки фазингом і готує відтворюваний тест та пропозицію виправлення.…",
+  "slug": "53-mozilla-znaishla-146-bahiv-u-firefox-za-try-tyzhni-z-gpt-6-c"
  }
 }
