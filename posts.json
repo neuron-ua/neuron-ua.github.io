@@ -275,16 +275,32 @@
   "id": 52,
   "date": "2026-12-13T08:09:20+00:00",
   "html": "🎂 OpenAI випустила GPT-6.3 Astra<br><br>Це спроба виправитися після невдалої GPT-6.2. Модель дешевша за завдання, напряму розуміє аудіо й відео та має режим persistent: над однією задачею вона може працювати до 24 годин. У тесті KernelGen від самої OpenAI він підняв результат із 60,8% до 76,5%.<br><br>Ліміти для Plus, Pro і Business збільшили втричі, а ціни в API лишилися як у 6.2.<br><br>🔗 Latent Space: <a href=\"https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/\" rel=\"nofollow noopener\" target=\"_blank\">https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/</a>",
+  "slug": "52-openai-vypustyla-gpt-6-3-astra",
   "title": "OpenAI випустила GPT-6.3 Astra",
-  "description": "Це спроба виправитися після невдалої GPT-6.2. Модель дешевша за завдання, напряму розуміє аудіо й відео та має режим persistent: над однією задачею вона…",
-  "slug": "52-openai-vypustyla-gpt-6-3-astra"
+  "description": "Це спроба виправитися після невдалої GPT-6.2. Модель дешевша за завдання, напряму розуміє аудіо й відео та має режим persistent: над однією задачею вона…"
  },
  "53": {
   "id": 53,
   "date": "2026-12-13T19:08:45+00:00",
   "html": "🦊 Mozilla знайшла 146 багів у Firefox за три тижні з GPT-6 Cyber<br><br>Для цього команда зібрала агентну систему: ШІ шукає вразливості в коді, перевіряє здогадки фазингом і готує відтворюваний тест та пропозицію виправлення. Другий агент перевіряє знахідку, 17 багів визнали серйозними.<br><br>Нічого не йде в реліз без людей: інженери оцінюють докази, пишуть фінальні патчі, а ще один інженер їх рев'юїть.<br><br>Корисно командам, які хочуть підключити ШІ до безпеки, не відмовляючись від людського контролю.<br><br>🔗 OpenAI: <a href=\"https://openai.com/business/customer-stories/mozilla-firefox-security\" rel=\"nofollow noopener\" target=\"_blank\">https://openai.com/business/customer-stories/mozilla-firefox-security</a>",
+  "slug": "53-mozilla-znaishla-146-bahiv-u-firefox-za-try-tyzhni-z-gpt-6-c",
   "title": "Mozilla знайшла 146 багів у Firefox за три тижні з GPT-6 Cyber",
-  "description": "Для цього команда зібрала агентну систему: ШІ шукає вразливості в коді, перевіряє здогадки фазингом і готує відтворюваний тест та пропозицію виправлення.…",
-  "slug": "53-mozilla-znaishla-146-bahiv-u-firefox-za-try-tyzhni-z-gpt-6-c"
+  "description": "Для цього команда зібрала агентну систему: ШІ шукає вразливості в коді, перевіряє здогадки фазингом і готує відтворюваний тест та пропозицію виправлення.…"
+ },
+ "54": {
+  "id": 54,
+  "date": "2026-12-14T06:34:02+00:00",
+  "html": "🧠 Люди бояться, що розучаться думати самі<br><br>Anthropic опитала 490 074 користувачів Claude зі 180 країн. 215 038 з них самі заговорили про залежність від ШІ, і 62% з цієї групи вже помічали надмірну залежність: 30% у себе, 22% в інших, 10% в обох випадках. Решта 38% лише остерігаються цього.<br><br>Найбільше респонденти бояться втратити здатність мислити самостійно. Один з опитаних із Японії порівняв себе з школярем, який каже: «Спитаймо маму».<br><br>Варто знати всім, хто звик відповідати на будь-яке питання через чат-бота.<br><br>🔗 The Decoder: <a href=\"https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/\" rel=\"nofollow noopener\" target=\"_blank\">https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/</a>",
+  "title": "Люди бояться, що розучаться думати самі",
+  "description": "Anthropic опитала 490 074 користувачів Claude зі 180 країн. 215 038 з них самі заговорили про залежність від ШІ, і 62% з цієї групи вже помічали надмірну…",
+  "slug": "54-liudy-boiatsia-shcho-rozuchatsia-dumaty-sami"
+ },
+ "55": {
+  "id": 55,
+  "date": "2026-12-14T13:24:34+00:00",
+  "html": "🛡 Користувачі Claude найбільше хочуть від Anthropic безпечнішого ШІ<br><br>Anthropic опитала 490 074 користувачів Claude і Claude Code. Найчастіше просили розвивати ШІ безпечніше (32%), на другому місці доступність (27%). Чим багатша країна, тим більше людей за безпеку, а чим бідніша, тим частіше кажуть, що ШІ задорогий.<br><br>Але вибірка нерепрезентативна: це лише користувачі Anthropic, які самі погодилися на інтерв'ю.<br><br>🔗 TechCrunch: <a href=\"https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/\" rel=\"nofollow noopener\" target=\"_blank\">https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/</a>",
+  "title": "Користувачі Claude найбільше хочуть від Anthropic безпечнішого ШІ",
+  "description": "Anthropic опитала 490 074 користувачів Claude і Claude Code. Найчастіше просили розвивати ШІ безпечніше (32%), на другому місці доступність (27%). Чим…",
+  "slug": "55-korystuvachi-claude-naibilshe-khochut-vid-anthropic-bezpechn"
  }
 }
