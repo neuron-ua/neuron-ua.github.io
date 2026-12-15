@@ -291,16 +291,32 @@
   "id": 54,
   "date": "2026-12-14T06:34:02+00:00",
   "html": "🧠 Люди бояться, що розучаться думати самі<br><br>Anthropic опитала 490 074 користувачів Claude зі 180 країн. 215 038 з них самі заговорили про залежність від ШІ, і 62% з цієї групи вже помічали надмірну залежність: 30% у себе, 22% в інших, 10% в обох випадках. Решта 38% лише остерігаються цього.<br><br>Найбільше респонденти бояться втратити здатність мислити самостійно. Один з опитаних із Японії порівняв себе з школярем, який каже: «Спитаймо маму».<br><br>Варто знати всім, хто звик відповідати на будь-яке питання через чат-бота.<br><br>🔗 The Decoder: <a href=\"https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/\" rel=\"nofollow noopener\" target=\"_blank\">https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/</a>",
+  "slug": "54-liudy-boiatsia-shcho-rozuchatsia-dumaty-sami",
   "title": "Люди бояться, що розучаться думати самі",
-  "description": "Anthropic опитала 490 074 користувачів Claude зі 180 країн. 215 038 з них самі заговорили про залежність від ШІ, і 62% з цієї групи вже помічали надмірну…",
-  "slug": "54-liudy-boiatsia-shcho-rozuchatsia-dumaty-sami"
+  "description": "Anthropic опитала 490 074 користувачів Claude зі 180 країн. 215 038 з них самі заговорили про залежність від ШІ, і 62% з цієї групи вже помічали надмірну…"
  },
  "55": {
   "id": 55,
   "date": "2026-12-14T13:24:34+00:00",
   "html": "🛡 Користувачі Claude найбільше хочуть від Anthropic безпечнішого ШІ<br><br>Anthropic опитала 490 074 користувачів Claude і Claude Code. Найчастіше просили розвивати ШІ безпечніше (32%), на другому місці доступність (27%). Чим багатша країна, тим більше людей за безпеку, а чим бідніша, тим частіше кажуть, що ШІ задорогий.<br><br>Але вибірка нерепрезентативна: це лише користувачі Anthropic, які самі погодилися на інтерв'ю.<br><br>🔗 TechCrunch: <a href=\"https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/\" rel=\"nofollow noopener\" target=\"_blank\">https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/</a>",
+  "slug": "55-korystuvachi-claude-naibilshe-khochut-vid-anthropic-bezpechn",
   "title": "Користувачі Claude найбільше хочуть від Anthropic безпечнішого ШІ",
-  "description": "Anthropic опитала 490 074 користувачів Claude і Claude Code. Найчастіше просили розвивати ШІ безпечніше (32%), на другому місці доступність (27%). Чим…",
-  "slug": "55-korystuvachi-claude-naibilshe-khochut-vid-anthropic-bezpechn"
+  "description": "Anthropic опитала 490 074 користувачів Claude і Claude Code. Найчастіше просили розвивати ШІ безпечніше (32%), на другому місці доступність (27%). Чим…"
+ },
+ "56": {
+  "id": 56,
+  "date": "2026-12-15T06:39:49+00:00",
+  "html": "🖱 Skydive: ChatGPT тепер керує вашим Mac<br><br>OpenAI показала Skydive: він бачить екран, клікає й друкує в застосунках за вашою голосовою чи текстовою командою. Заявлена швидкість у понад десять разів вища, ніж у нинішнього режиму керування комп'ютером, а курс можна змінити просто на ходу.<br><br>Поки що лише для macOS: для Pro (крім ЄЕЗ, Британії та Швейцарії) і Business Premium у світі. Windows обіцяють згодом.<br><br>🔗 OpenAI: <a href=\"https://openai.com/index/meet-skydive\" rel=\"nofollow noopener\" target=\"_blank\">https://openai.com/index/meet-skydive</a>",
+  "title": "Skydive: ChatGPT тепер керує вашим Mac",
+  "description": "OpenAI показала Skydive: він бачить екран, клікає й друкує в застосунках за вашою голосовою чи текстовою командою. Заявлена швидкість у понад десять разів…",
+  "slug": "56-skydive-chatgpt-teper-keruie-vashym-mac"
+ },
+ "57": {
+  "id": 57,
+  "date": "2026-12-15T10:31:52+00:00",
+  "html": "🤖 Gemini Agent: помічник, який діє сам<br><br>Google запускає в застосунку Gemini агента з одним безперервним чатом на телефоні, вебі, macOS і Windows. З вашого дозволу він читає й надсилає листи, керує календарем, працює з Drive і дзвонить у компанії. Безкоштовний, спершу в США, Канаді, Австралії та Південній Кореї.<br><br>Кому згодиться: тим, хто живе в сервісах Google і хоче скинути на ШІ пошту, записи та документи.<br><br>🔗 Ars Technica: <a href=\"https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/\" rel=\"nofollow noopener\" target=\"_blank\">https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/</a>",
+  "title": "Gemini Agent: помічник, який діє сам",
+  "description": "Google запускає в застосунку Gemini агента з одним безперервним чатом на телефоні, вебі, macOS і Windows. З вашого дозволу він читає й надсилає листи, керує…",
+  "slug": "57-gemini-agent-pomichnyk-iakyi-diie-sam"
  }
 }
