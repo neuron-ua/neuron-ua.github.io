@@ -307,16 +307,16 @@
   "id": 56,
   "date": "2026-12-15T06:39:49+00:00",
   "html": "🖱 Skydive: ChatGPT тепер керує вашим Mac<br><br>OpenAI показала Skydive: він бачить екран, клікає й друкує в застосунках за вашою голосовою чи текстовою командою. Заявлена швидкість у понад десять разів вища, ніж у нинішнього режиму керування комп'ютером, а курс можна змінити просто на ходу.<br><br>Поки що лише для macOS: для Pro (крім ЄЕЗ, Британії та Швейцарії) і Business Premium у світі. Windows обіцяють згодом.<br><br>🔗 OpenAI: <a href=\"https://openai.com/index/meet-skydive\" rel=\"nofollow noopener\" target=\"_blank\">https://openai.com/index/meet-skydive</a>",
+  "slug": "56-skydive-chatgpt-teper-keruie-vashym-mac",
   "title": "Skydive: ChatGPT тепер керує вашим Mac",
-  "description": "OpenAI показала Skydive: він бачить екран, клікає й друкує в застосунках за вашою голосовою чи текстовою командою. Заявлена швидкість у понад десять разів…",
-  "slug": "56-skydive-chatgpt-teper-keruie-vashym-mac"
+  "description": "OpenAI показала Skydive: він бачить екран, клікає й друкує в застосунках за вашою голосовою чи текстовою командою. Заявлена швидкість у понад десять разів…"
  },
  "57": {
   "id": 57,
   "date": "2026-12-15T10:31:52+00:00",
   "html": "🤖 Gemini Agent: помічник, який діє сам<br><br>Google запускає в застосунку Gemini агента з одним безперервним чатом на телефоні, вебі, macOS і Windows. З вашого дозволу він читає й надсилає листи, керує календарем, працює з Drive і дзвонить у компанії. Безкоштовний, спершу в США, Канаді, Австралії та Південній Кореї.<br><br>Кому згодиться: тим, хто живе в сервісах Google і хоче скинути на ШІ пошту, записи та документи.<br><br>🔗 Ars Technica: <a href=\"https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/\" rel=\"nofollow noopener\" target=\"_blank\">https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/</a>",
+  "slug": "57-gemini-agent-pomichnyk-iakyi-diie-sam",
   "title": "Gemini Agent: помічник, який діє сам",
-  "description": "Google запускає в застосунку Gemini агента з одним безперервним чатом на телефоні, вебі, macOS і Windows. З вашого дозволу він читає й надсилає листи, керує…",
-  "slug": "57-gemini-agent-pomichnyk-iakyi-diie-sam"
+  "description": "Google запускає в застосунку Gemini агента з одним безперервним чатом на телефоні, вебі, macOS і Windows. З вашого дозволу він читає й надсилає листи, керує…"
  }
 }
