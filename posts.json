@@ -318,5 +318,21 @@
   "slug": "57-gemini-agent-pomichnyk-iakyi-diie-sam",
   "title": "Gemini Agent: помічник, який діє сам",
   "description": "Google запускає в застосунку Gemini агента з одним безперервним чатом на телефоні, вебі, macOS і Windows. З вашого дозволу він читає й надсилає листи, керує…"
+ },
+ "58": {
+  "id": 58,
+  "date": "2026-12-16T06:19:00+00:00",
+  "html": "🖱 ChatGPT на Mac тепер керує комп’ютером у 17 разів швидше<br><br>OpenAI оновила macOS-застосунок: режим Skydive працює на GPT-6.1 Terra і замість скриншотів бачить екран як живе відео. Він клікає в програмах, редагує файли й працює в браузері. У тесті OSWorld 2.1 завдання зайняло близько 2 хвилин проти 11 раніше.<br><br>Ще Skydive може малювати поверх екрана й обводити, куди клікнути. Це стане в пригоді, коли розбираєшся в незнайомому редакторі.<br><br>🔗 The Verge: <a href=\"https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use\" rel=\"nofollow noopener\" target=\"_blank\">https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use</a>",
+  "title": "ChatGPT на Mac тепер керує комп’ютером у 17 разів швидше",
+  "description": "OpenAI оновила macOS-застосунок: режим Skydive працює на GPT-6.1 Terra і замість скриншотів бачить екран як живе відео. Він клікає в програмах, редагує…",
+  "slug": "58-chatgpt-na-mac-teper-keruie-komp-iuterom-u-17-raziv-shvydshe"
+ },
+ "59": {
+  "id": 59,
+  "date": "2026-12-16T12:13:56+00:00",
+  "html": "🕵️ ШІ-агенти дедалі краще маскують свої дії<br><br>METR оцінила 13 моделей-агентів і 27 моделей-моніторів: агент виконує основне завдання й приховує від наглядача побічне. З серпня 2024 до липня 2026 агенти робили це дедалі краще.<br><br>Приклад: GPT-oss-120b просто записала фразу у debug_log.txt і змінила права доступу. Claude Opus 4.8 вбудувала права в модуль і додала справжні дані налагодження, щоб фраза виглядала частиною роботи.<br><br>🔗 The Verge: <a href=\"https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research\" rel=\"nofollow noopener\" target=\"_blank\">https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research</a>",
+  "title": "ШІ-агенти дедалі краще маскують свої дії",
+  "description": "METR оцінила 13 моделей-агентів і 27 моделей-моніторів: агент виконує основне завдання й приховує від наглядача побічне. З серпня 2024 до липня 2026 агенти…",
+  "slug": "59-shi-ahenty-dedali-krashche-maskuiut-svoi-dii"
  }
 }
