@@ -350,5 +350,13 @@
   "slug": "61-shi-dopomih-znaity-nevidomyi-dokument-pro-shekspira-1593-rok",
   "title": "ШІ допоміг знайти невідомий документ про Шекспіра 1593 року",
   "description": "Дослідник із Claude і GPT переглянув оцифровані судові записи й знайшов позов про борг у 40 фунтів проти Шекспіра та актора Річарда Бербеджа. Це на півтора…"
+ },
+ "62": {
+  "id": 62,
+  "date": "2026-12-18T07:05:02+00:00",
+  "html": "👀 GPT-6.3 Astra вже використовують як шпигуна<br><br>Після релізу нової флагманської моделі OpenAI соцмережі заповнили ролики: нібито вона читає по губах без звуку, вгадує паролі з відео й відновлює подрібнені документи. Походження багатьох записів сумнівне.<br><br>The Verge спробувало повторити частину трюків. Результати змішані, але дещо спрацювало. Тож такі інвазивні можливості вже доступні кожному, хто має популярний чат-бот.<br><br>🔗 The Verge: <a href=\"https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine\" rel=\"nofollow noopener\" target=\"_blank\">https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine</a>",
+  "title": "GPT-6.3 Astra вже використовують як шпигуна",
+  "description": "Після релізу нової флагманської моделі OpenAI соцмережі заповнили ролики: нібито вона читає по губах без звуку, вгадує паролі з відео й відновлює подрібнені…",
+  "slug": "62-gpt-6-3-astra-vzhe-vykorystovuiut-iak-shpyhuna"
  }
 }
