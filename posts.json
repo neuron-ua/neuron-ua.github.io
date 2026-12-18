@@ -355,8 +355,16 @@
   "id": 62,
   "date": "2026-12-18T07:05:02+00:00",
   "html": "👀 GPT-6.3 Astra вже використовують як шпигуна<br><br>Після релізу нової флагманської моделі OpenAI соцмережі заповнили ролики: нібито вона читає по губах без звуку, вгадує паролі з відео й відновлює подрібнені документи. Походження багатьох записів сумнівне.<br><br>The Verge спробувало повторити частину трюків. Результати змішані, але дещо спрацювало. Тож такі інвазивні можливості вже доступні кожному, хто має популярний чат-бот.<br><br>🔗 The Verge: <a href=\"https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine\" rel=\"nofollow noopener\" target=\"_blank\">https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine</a>",
+  "slug": "62-gpt-6-3-astra-vzhe-vykorystovuiut-iak-shpyhuna",
   "title": "GPT-6.3 Astra вже використовують як шпигуна",
-  "description": "Після релізу нової флагманської моделі OpenAI соцмережі заповнили ролики: нібито вона читає по губах без звуку, вгадує паролі з відео й відновлює подрібнені…",
-  "slug": "62-gpt-6-3-astra-vzhe-vykorystovuiut-iak-shpyhuna"
+  "description": "Після релізу нової флагманської моделі OpenAI соцмережі заповнили ролики: нібито вона читає по губах без звуку, вгадує паролі з відео й відновлює подрібнені…"
+ },
+ "63": {
+  "id": 63,
+  "date": "2026-12-18T11:08:50+00:00",
+  "html": "🎙 Claude навчився виконувати завдання за голосом<br><br>Тепер можна продиктувати Claude, щоб він зробив презентацію, документ чи лист або вніс правки в таблицю, і далі розмовляти з ним, поки він працює. Ще з'явилися диктування 60 мовами та Live Translate для живого перекладу розмов на смартфоні.<br><br>Голосові завдання доступні на Pro, Max, Ultra і Team, диктування також на Free, а Live Translate поки в бета-версії для Pro, Max і Ultra. Аудіо, за словами компанії, не зберігається і для навчання не використовується.<br><br>🔗 <a href=\"http://AIN.UA/\" rel=\"nofollow noopener\" target=\"_blank\">AIN.UA</a>: <a href=\"https://ain.ua/2026/12/18/anthropic-zapustila-novi-golosovi-funkciyi-u-claude/\" rel=\"nofollow noopener\" target=\"_blank\">https://ain.ua/2026/12/18/anthropic-zapustila-novi-golosovi-funkciyi-u-claude/</a>",
+  "title": "Claude навчився виконувати завдання за голосом",
+  "description": "Тепер можна продиктувати Claude, щоб він зробив презентацію, документ чи лист або вніс правки в таблицю, і далі розмовляти з ним, поки він працює. Ще…",
+  "slug": "63-claude-navchyvsia-vykonuvaty-zavdannia-za-holosom"
  }
 }
