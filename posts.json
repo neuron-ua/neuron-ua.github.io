@@ -398,5 +398,13 @@
   "slug": "67-claude-sonnet-5-6-i-opus-5-6",
   "title": "Claude Sonnet 5.6 і Opus 5.6",
   "description": "Anthropic випустила дві нові моделі. Ціна та сама, що в попередників, а можливості, схоже, суттєво зросли. Підписникам на свята вдвічі збільшили ліміти й…"
+ },
+ "68": {
+  "id": 68,
+  "date": "2026-12-23T07:18:16+00:00",
+  "html": "🤖 Anthropic: ШІ-агенти виконують приблизно половину дослідницької роботи в компанії<br><br>За внутрішніми даними, обсяг коду на одну людину виріс у 150 разів. Як пише Financial Times, в Anthropic очікують, що ШІ почне самовдосконалюватися вже наступного літа, тому навмисно затримують наступний великий етап навчання моделі.<br><br>Те, що раніше було теорією, тепер підкріплене цифрами з однієї з провідних лабораторій.<br><br>🔗 The Decoder: <a href=\"https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/\" rel=\"nofollow noopener\" target=\"_blank\">https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/</a>",
+  "title": "Anthropic: ШІ-агенти виконують приблизно половину дослідницької роботи в компанії",
+  "description": "За внутрішніми даними, обсяг коду на одну людину виріс у 150 разів. Як пише Financial Times, в Anthropic очікують, що ШІ почне самовдосконалюватися вже…",
+  "slug": "68-anthropic-shi-ahenty-vykonuiut-pryblyzno-polovynu-doslidnyts"
  }
 }
