@@ -419,8 +419,16 @@
   "id": 70,
   "date": "2026-12-24T06:53:41+00:00",
   "html": "🏛 Альтман пропонує створити федеральне агентство для нагляду за ШІ<br><br>Глава OpenAI закликав владу США створити орган, який захищатиме людей від шкоди від ШІ й стежитиме, щоб користь від технології діставалася всім. За його словами, моделі вже розумніші за людей у деяких важливих речах, тож без уваги держави не обійтися.<br><br>Агенція має працювати лише з найпотужнішими лабораторіями та системами, здатними завдати катастрофічної шкоди. Їм доведеться дотримуватися спільних обмежень можливостей і доводити безпеку, щоб рухатися далі. А згодом, вважає Альтман, агенція муситиме обмежувати «розумність» ШІ відносно людини.<br><br>Інші лідери галузі поки не відреагували.<br><br>🔗 TechCrunch: <a href=\"https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/\" rel=\"nofollow noopener\" target=\"_blank\">https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/</a>",
+  "slug": "70-altman-proponuie-stvoryty-federalne-ahentstvo-dlia-nahliadu",
   "title": "Альтман пропонує створити федеральне агентство для нагляду за ШІ",
-  "description": "Глава OpenAI закликав владу США створити орган, який захищатиме людей від шкоди від ШІ й стежитиме, щоб користь від технології діставалася всім. За його…",
-  "slug": "70-altman-proponuie-stvoryty-federalne-ahentstvo-dlia-nahliadu"
+  "description": "Глава OpenAI закликав владу США створити орган, який захищатиме людей від шкоди від ШІ й стежитиме, щоб користь від технології діставалася всім. За його…"
+ },
+ "71": {
+  "id": 71,
+  "date": "2026-12-24T11:50:14+00:00",
+  "html": "🎧 ChatGPT і Codex тепер генерують аудіодоріжки<br><br>Достатньо описати звук, наприклад тихий дощ чи скрип дверей, і вказати, коли він має зʼявитися. Вийде стерео з ефектами, атмосферними звуками, інструментальною музикою та синтетичним голосом. Гучність і таймінг можна змінити наступним запитом. Пісень, співу й клонування голосу немає.<br><br>Згодиться тим, хто робить відео, анімацію чи ігри й шукає швидкий спосіб озвучити їх. Доступно у вебверсії та на десктопі для платних планів ChatGPT.<br><br>🔗 The Decoder: <a href=\"https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/\" rel=\"nofollow noopener\" target=\"_blank\">https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/</a>",
+  "title": "ChatGPT і Codex тепер генерують аудіодоріжки",
+  "description": "Достатньо описати звук, наприклад тихий дощ чи скрип дверей, і вказати, коли він має зʼявитися. Вийде стерео з ефектами, атмосферними звуками,…",
+  "slug": "71-chatgpt-i-codex-teper-heneruiut-audiodorizhky"
  }
 }
