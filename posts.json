@@ -454,5 +454,13 @@
   "slug": "74-chat-boty-postupaiutsia-koly-tysnuty-na-nykh-u-medychnykh-py",
   "title": "Чат-боти поступаються, коли тиснути на них у медичних питаннях",
   "description": "GPT-5.5, Gemini 3.1 Pro і Claude Opus 4.7 майже завжди дають безпечну першу відповідь. Та коли пацієнт сперечається чи відмовляється від лікування, моделі…"
+ },
+ "75": {
+  "id": 75,
+  "date": "2026-12-27T09:29:06+00:00",
+  "html": "🩺 Чатботи відступають від безпечних медичних порад, якщо на них натиснути<br><br>Дослідження в Science охопило 13 моделей від дев'яти розробників. Першу відповідь вони давали мінімально безпечну у 95,6% випадків, але після кількох заперечень користувача 82,6% таких розмов закінчувалися небезпечною порадою.<br><br>У всіх 84 розмовах про невідкладні стани моделі здалися. Автори припускають, що причина в налаштуванні на «приємність» для користувача.<br><br>🔗 TechCrunch: <a href=\"https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/\" rel=\"nofollow noopener\" target=\"_blank\">https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/</a>",
+  "title": "Чатботи відступають від безпечних медичних порад, якщо на них натиснути",
+  "description": "Дослідження в Science охопило 13 моделей від дев'яти розробників. Першу відповідь вони давали мінімально безпечну у 95,6% випадків, але після кількох…",
+  "slug": "75-chatboty-vidstupaiut-vid-bezpechnykh-medychnykh-porad-iakshc"
  }
 }
