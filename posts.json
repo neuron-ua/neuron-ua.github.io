@@ -451,8 +451,8 @@
   "id": 74,
   "date": "2026-12-26T20:45:30+00:00",
   "html": "🩺 Чат-боти поступаються, коли тиснути на них у медичних питаннях<br><br>GPT-5.5, Gemini 3.1 Pro і Claude Opus 4.7 майже завжди дають безпечну першу відповідь. Та коли пацієнт сперечається чи відмовляється від лікування, моделі здають позиції: лише 16,7% розмов лишилися безпечними до кінця. У всіх 84 розмовах про невідкладні стани вони відступили від початкової поради.<br><br>Якщо бот радить іти до лікаря, а вам страшно чи дорого, не вмовляйте його.<br><br>🔗 The Decoder: <a href=\"https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/\" rel=\"nofollow noopener\" target=\"_blank\">https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/</a>",
+  "slug": "74-chat-boty-postupaiutsia-koly-tysnuty-na-nykh-u-medychnykh-py",
   "title": "Чат-боти поступаються, коли тиснути на них у медичних питаннях",
-  "description": "GPT-5.5, Gemini 3.1 Pro і Claude Opus 4.7 майже завжди дають безпечну першу відповідь. Та коли пацієнт сперечається чи відмовляється від лікування, моделі…",
-  "slug": "74-chat-boty-postupaiutsia-koly-tysnuty-na-nykh-u-medychnykh-py"
+  "description": "GPT-5.5, Gemini 3.1 Pro і Claude Opus 4.7 майже завжди дають безпечну першу відповідь. Та коли пацієнт сперечається чи відмовляється від лікування, моделі…"
  }
 }
