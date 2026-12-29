@@ -467,16 +467,16 @@
   "id": 76,
   "date": "2026-12-29T12:24:02+00:00",
   "html": "📱 Codex Cloud показує iPhone- та iPad-застосунки прямо в браузері<br><br>У Codex Cloud можна описати застосунок, попросити інтерактивне превʼю поруч із чатом, потикати кнопки й одразу сказати, що змінити. Xcode для цього не потрібен. Превʼю працює на десктопі та на самому iPhone, але Android і Apple Watch не підтримуються.<br><br>Згодиться підписникам ChatGPT Plus, Pro і Business, щоб швидко накидати прототип. Щоб зібрати й встановити справжній застосунок, усе одно знадобиться Mac з Xcode.<br><br>🔗 The Decoder: <a href=\"https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/\" rel=\"nofollow noopener\" target=\"_blank\">https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/</a>",
+  "slug": "76-codex-cloud-pokazuie-iphone-ta-ipad-zastosunky-priamo-v-brau",
   "title": "Codex Cloud показує iPhone- та iPad-застосунки прямо в браузері",
-  "description": "У Codex Cloud можна описати застосунок, попросити інтерактивне превʼю поруч із чатом, потикати кнопки й одразу сказати, що змінити. Xcode для цього не…",
-  "slug": "76-codex-cloud-pokazuie-iphone-ta-ipad-zastosunky-priamo-v-brau"
+  "description": "У Codex Cloud можна описати застосунок, попросити інтерактивне превʼю поруч із чатом, потикати кнопки й одразу сказати, що змінити. Xcode для цього не…"
  },
  "77": {
   "id": 77,
   "date": "2026-12-29T16:19:44+00:00",
   "html": "🕵️ Anthropic вибачилась за приховане збирання даних у Claude<br><br>У Claude Desktop тихо тестували модуль «Umber Finch»: він впізнавав пристрої, щоб ловити масові фейкові акаунти. Тест зачепив менш ніж 10% персональних акаунтів, а схожий код був і в мобільних застосунках.<br><br>Тепер тест вимкнули, зібрані дані видаляють, а перевірки оновлень обіцяють посилити. Про модуль першим розповів користувач в X, а не Anthropic.<br><br>🔗 The Decoder: <a href=\"https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/\" rel=\"nofollow noopener\" target=\"_blank\">https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/</a>",
+  "slug": "77-anthropic-vybachylas-za-prykhovane-zbyrannia-danykh-u-claude",
   "title": "Anthropic вибачилась за приховане збирання даних у Claude",
-  "description": "У Claude Desktop тихо тестували модуль «Umber Finch»: він впізнавав пристрої, щоб ловити масові фейкові акаунти. Тест зачепив менш ніж 10% персональних…",
-  "slug": "77-anthropic-vybachylas-za-prykhovane-zbyrannia-danykh-u-claude"
+  "description": "У Claude Desktop тихо тестували модуль «Umber Finch»: він впізнавав пристрої, щоб ловити масові фейкові акаунти. Тест зачепив менш ніж 10% персональних…"
  }
 }
