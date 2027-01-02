@@ -478,5 +478,13 @@
   "slug": "77-anthropic-vybachylas-za-prykhovane-zbyrannia-danykh-u-claude",
   "title": "Anthropic вибачилась за приховане збирання даних у Claude",
   "description": "У Claude Desktop тихо тестували модуль «Umber Finch»: він впізнавав пристрої, щоб ловити масові фейкові акаунти. Тест зачепив менш ніж 10% персональних…"
+ },
+ "78": {
+  "id": 78,
+  "date": "2027-01-02T09:21:57+00:00",
+  "html": "🧮 Анонім виклав ШІ-доказ частини програми Ленглендса<br><br>Її називають «великою єдиною теорією математики»: вона перекладає складні питання про числа мовою геометрії та симетрій. Автор стверджує, що цей «переклад» працює в значно ширшому колі випадків, ніж відомо досі. Це 18 млн рядків коду й майже 100 ГБ даних.<br><br>Ендрю Сазерленд з MIT перевіряє доказ: помилок поки не знайшов, але перевірка триває.<br><br>🔗 The Decoder: <a href=\"https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/\" rel=\"nofollow noopener\" target=\"_blank\">https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/</a>",
+  "title": "Анонім виклав ШІ-доказ частини програми Ленглендса",
+  "description": "Її називають «великою єдиною теорією математики»: вона перекладає складні питання про числа мовою геометрії та симетрій. Автор стверджує, що цей «переклад»…",
+  "slug": "78-anonim-vyklav-shi-dokaz-chastyny-prohramy-lenhlendsa"
  }
 }
